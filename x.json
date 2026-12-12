@@ -4,11 +4,5 @@
         "key": "key12345",
         "expirydate": "31-12-2025",
         "Allowoffline": true
-    },
-    {
-        "device_id": "8f7cde2cb3653491",
-        "key": "ASADI",
-        "expirydate": "15-06-2028",
-        "Allowoffline": false
     }
 ]
