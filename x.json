@@ -10,5 +10,11 @@
         "key": "AMIR",
         "expirydate": "30-12-2029",
         "Allowoffline": false
+    },
+    {
+        "device_id": "8f7cde2cb3653491",
+        "key": "ASADI",
+        "expirydate": "30-12-2028",
+        "Allowoffline": false
     }
 ]
