@@ -22,5 +22,11 @@
         "key": "ed336ccb315a2994",
         "expirydate": "30-12-2029",
         "Allowoffline": false
+    },
+    {
+        "device_id": "ed336ccb315a2994",
+        "key": "ed336ccb315a2994",
+        "expirydate": "30-12-2029",
+        "Allowoffline": false
     }
 ]
