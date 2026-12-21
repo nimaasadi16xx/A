@@ -238,5 +238,11 @@
         "key": "iqw",
         "expirydate": "30-2-2027",
         "Allowoffline": false
+    },
+    {
+        "device_id": "af04f0513527a909",
+        "key": "tez",
+        "expirydate": "30-2-2027",
+        "Allowoffline": false
     }
 ]
