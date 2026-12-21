@@ -190,5 +190,11 @@
         "key": "mk",
         "expirydate": "30-2-2027",
         "Allowoffline": false
+    },
+    {
+        "device_id": "b64712e6633e5480",
+        "key": "zt",
+        "expirydate": "30-2-2027",
+        "Allowoffline": false
     }
 ]
