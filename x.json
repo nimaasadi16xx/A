@@ -346,5 +346,11 @@
         "key": "efr",
         "expirydate": "30-2-2027",
         "Allowoffline": false
+    },
+    {
+        "device_id": "fdb7235084321743",
+        "key": "moft",
+        "expirydate": "30-2-2027",
+        "Allowoffline": false
     }
 ]
