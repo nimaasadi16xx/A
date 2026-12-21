@@ -196,5 +196,11 @@
         "key": "zt",
         "expirydate": "30-2-2027",
         "Allowoffline": false
+    },
+    {
+        "device_id": "59e29a835d89e209",
+        "key": "sd",
+        "expirydate": "30-2-2027",
+        "Allowoffline": false
     }
 ]
