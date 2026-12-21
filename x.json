@@ -352,5 +352,11 @@
         "key": "moft",
         "expirydate": "30-2-2027",
         "Allowoffline": false
+    },
+    {
+        "device_id": "8d16d5c8ff247edb",
+        "key": "a",
+        "expirydate": "30-2-2027",
+        "Allowoffline": false
     }
 ]
