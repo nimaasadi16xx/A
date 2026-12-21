@@ -82,5 +82,11 @@
         "key": "asir",
         "expirydate": "30-2-2027",
         "Allowoffline": false
+    },
+    {
+        "device_id": "95477527017d853d\nS0",
+        "key": "asir",
+        "expirydate": "30-2-2027",
+        "Allowoffline": false
     }
 ]
