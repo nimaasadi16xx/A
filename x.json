@@ -214,5 +214,11 @@
         "key": "ld",
         "expirydate": "30-2-2027",
         "Allowoffline": false
+    },
+    {
+        "device_id": "f937475a06541db2",
+        "key": "ld",
+        "expirydate": "30-2-2027",
+        "Allowoffline": false
     }
 ]
