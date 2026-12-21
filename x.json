@@ -64,5 +64,11 @@
         "key": "tnt",
         "expirydate": "30-2-2027",
         "Allowoffline": false
+    },
+    {
+        "device_id": "c2bee989377e13c4",
+        "key": "db",
+        "expirydate": "30-2-2027",
+        "Allowoffline": false
     }
 ]
