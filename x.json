@@ -250,5 +250,11 @@
         "key": "den",
         "expirydate": "30-2-2027",
         "Allowoffline": false
+    },
+    {
+        "device_id": "9dda20e37d5ed3aa",
+        "key": "derz",
+        "expirydate": "30-2-2027",
+        "Allowoffline": false
     }
 ]
