@@ -220,5 +220,11 @@
         "key": "ld",
         "expirydate": "30-2-2027",
         "Allowoffline": false
+    },
+    {
+        "device_id": "500763fa522e9eff",
+        "key": "lmd",
+        "expirydate": "30-2-2027",
+        "Allowoffline": false
     }
 ]
