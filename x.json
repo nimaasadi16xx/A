@@ -256,5 +256,11 @@
         "key": "derz",
         "expirydate": "30-2-2027",
         "Allowoffline": false
+    },
+    {
+        "device_id": "eff968dcb143dda0",
+        "key": "hemtq",
+        "expirydate": "30-2-2027",
+        "Allowoffline": false
     }
 ]
