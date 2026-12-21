@@ -310,5 +310,11 @@
         "key": "deng",
         "expirydate": "30-2-2027",
         "Allowoffline": false
+    },
+    {
+        "device_id": "19f554eab42c6b69",
+        "key": "dengo",
+        "expirydate": "30-2-2027",
+        "Allowoffline": false
     }
 ]
