@@ -280,5 +280,11 @@
         "key": "qqqz",
         "expirydate": "30-2-2027",
         "Allowoffline": false
+    },
+    {
+        "device_id": "02e172771b49b284",
+        "key": "qqqz",
+        "expirydate": "30-2-2027",
+        "Allowoffline": false
     }
 ]
