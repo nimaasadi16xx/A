@@ -412,5 +412,11 @@
         "key": "farn",
         "expirydate": "30-2-2027",
         "Allowoffline": false
+    },
+    {
+        "device_id": "7fbf8ab06ba03ba3",
+        "key": "farns",
+        "expirydate": "30-2-2027",
+        "Allowoffline": false
     }
 ]
