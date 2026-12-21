@@ -244,5 +244,11 @@
         "key": "tez",
         "expirydate": "30-2-2027",
         "Allowoffline": false
+    },
+    {
+        "device_id": "b495efe4420c2a6f",
+        "key": "den",
+        "expirydate": "30-2-2027",
+        "Allowoffline": false
     }
 ]
