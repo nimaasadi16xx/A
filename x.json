@@ -340,5 +340,11 @@
         "key": "efr",
         "expirydate": "30-2-2027",
         "Allowoffline": false
+    },
+    {
+        "device_id": "a60beb44c96b8115",
+        "key": "efr",
+        "expirydate": "30-2-2027",
+        "Allowoffline": false
     }
 ]
