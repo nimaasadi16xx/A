@@ -262,5 +262,11 @@
         "key": "hemtq",
         "expirydate": "30-2-2027",
         "Allowoffline": false
+    },
+    {
+        "device_id": "8d7e50fa6bfcb2ad",
+        "key": "qqqq",
+        "expirydate": "30-2-2027",
+        "Allowoffline": false
     }
 ]
