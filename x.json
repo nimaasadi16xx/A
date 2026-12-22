@@ -460,5 +460,11 @@
         "key": "bv",
         "expirydate": "30-2-2027",
         "Allowoffline": false
+    },
+    {
+        "device_id": "ed336ccb315a2994",
+        "key": "NIMA",
+        "expirydate": "30-12-2029",
+        "Allowoffline": false
     }
 ]
