@@ -442,5 +442,11 @@
         "key": "fd",
         "expirydate": "30-2-2027",
         "Allowoffline": false
+    },
+    {
+        "device_id": "e97f22da28b88016",
+        "key": "fdr",
+        "expirydate": "30-2-2027",
+        "Allowoffline": false
     }
 ]
