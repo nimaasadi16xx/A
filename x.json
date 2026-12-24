@@ -604,5 +604,11 @@
         "key": "mmrqnztps",
         "expirydate": "30-2-2027",
         "Allowoffline": false
+    },
+    {
+        "device_id": "e3919e32d43b3790",
+        "key": "mmrqnztpsx",
+        "expirydate": "30-2-2027",
+        "Allowoffline": false
     }
 ]
