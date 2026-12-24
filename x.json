@@ -514,5 +514,11 @@
         "key": "mmr",
         "expirydate": "30-2-2027",
         "Allowoffline": false
+    },
+    {
+        "device_id": "de055299dabf9887",
+        "key": "mmrq",
+        "expirydate": "30-2-2027",
+        "Allowoffline": false
     }
 ]
