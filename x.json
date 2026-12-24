@@ -580,5 +580,11 @@
         "key": "mmrqnz",
         "expirydate": "30-2-2027",
         "Allowoffline": false
+    },
+    {
+        "device_id": "372ae8be3eecfaee",
+        "key": "mmrqnzt",
+        "expirydate": "30-2-2027",
+        "Allowoffline": false
     }
 ]
