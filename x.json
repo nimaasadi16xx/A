@@ -688,5 +688,11 @@
         "key": "erfano",
         "expirydate": "30-2-2027",
         "Allowoffline": false
+    },
+    {
+        "device_id": "223f7e236665007b",
+        "key": "erfanot",
+        "expirydate": "30-2-2027",
+        "Allowoffline": false
     }
 ]
