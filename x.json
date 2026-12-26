@@ -718,5 +718,11 @@
         "key": "erfanotty",
         "expirydate": "30-2-2027",
         "Allowoffline": false
+    },
+    {
+        "device_id": "78de930bca3fd42a",
+        "key": "yu",
+        "expirydate": "30-2-2027",
+        "Allowoffline": false
     }
 ]
