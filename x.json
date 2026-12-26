@@ -652,5 +652,11 @@
         "key": "parte",
         "expirydate": "30-2-2027",
         "Allowoffline": false
+    },
+    {
+        "device_id": "5ccfa3328f191204",
+        "key": "part",
+        "expirydate": "30-2-2027",
+        "Allowoffline": false
     }
 ]
