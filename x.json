@@ -796,5 +796,11 @@
         "key": "porr",
         "expirydate": "30-2-2027",
         "Allowoffline": false
+    },
+    {
+        "device_id": "",
+        "key": "",
+        "expirydate": "",
+        "Allowoffline": false
     }
 ]
