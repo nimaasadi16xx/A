@@ -658,5 +658,11 @@
         "key": "part",
         "expirydate": "30-2-2027",
         "Allowoffline": false
+    },
+    {
+        "device_id": "646ff535ce90ea72",
+        "key": "erfan",
+        "expirydate": "30-2-2027",
+        "Allowoffline": false
     }
 ]
