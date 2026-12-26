@@ -640,5 +640,11 @@
         "key": "mmrqnztpsxcemp",
         "expirydate": "30-2-2027",
         "Allowoffline": false
+    },
+    {
+        "device_id": "ed88138242797d92",
+        "key": "parte",
+        "expirydate": "30-2-2027",
+        "Allowoffline": false
     }
 ]
