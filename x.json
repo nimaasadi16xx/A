@@ -868,5 +868,11 @@
         "key": "mahdi",
         "expirydate": "30-2-2027",
         "Allowoffline": false
+    },
+    {
+        "device_id": "628c659f359c4a69",
+        "key": "dn",
+        "expirydate": "30-2-2027",
+        "Allowoffline": false
     }
 ]
